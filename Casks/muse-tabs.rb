@@ -1,6 +1,6 @@
 cask "muse-tabs" do
-  version "1.5.10"
-  sha256 "81f110534bbe250ace5eedb19f7a7c97f0588019535332c465529c5079c873a1"
+  version "1.5.11"
+  sha256 "602021618279432fec3d4513261e3723cdb744e153ed342a4b3988844718cc7f"
 
   url "https://storage.muoi.one/f/public/musetabs/Muse-Tabs-#{version}-arm64.dmg"
   name "Muse Tabs"
