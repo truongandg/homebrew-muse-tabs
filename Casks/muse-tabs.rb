@@ -1,6 +1,6 @@
 cask "muse-tabs" do
-  version "1.5.8"
-  sha256 "bfe8f9db02dce657a23e95ed98b2fc5b05f2a248ab3638a1066fa63713d5a9a7"
+  version "1.5.9"
+  sha256 "eec55e40f6f0e430b687c20a5432563283289199a38d626c1e613c2ec8be2d25"
 
   url "https://storage.muoi.one/f/public/musetabs/Muse-Tabs-#{version}-arm64.dmg"
   name "Muse Tabs"
@@ -24,3 +24,4 @@ cask "muse-tabs" do
     On first launch, right-click the app and choose Open.
   EOS
 end
+
